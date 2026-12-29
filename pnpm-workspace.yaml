@@ -1,2 +1,10 @@
 allowBuilds:
   "@movie-web/providers": false
+
+overrides:
+  # @movie-web/providers is no longer updated; these carry the security fixes
+  # its own ranges do not reach. domutils stays on 3: the selector engine that
+  # cheerio 1.2 uses crashes with domutils 4.
+  cookie: ^0.7.2
+  css-what: ^8.1.0
+  parse5: ^8.1.1
